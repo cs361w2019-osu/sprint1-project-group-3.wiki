@@ -1,1 +1,0 @@
-The game is done when both players can successfully place their ships and sink their opponent's ships, as well as see the game happening.
