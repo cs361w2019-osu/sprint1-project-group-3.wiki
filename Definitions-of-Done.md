@@ -1,2 +1,1 @@
-1. Stuff
-2. more stuff
+1. Functionally implemented feature that completes it's defined task and can withstand attempts to "break" or crash it and the surrounding program environment.
