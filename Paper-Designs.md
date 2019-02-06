@@ -7,3 +7,8 @@ Josh's Designs:
 ![](https://cdn.discordapp.com/attachments/540684092728016937/541371297859502100/JPEG_20190202_133602.jpg)
 ![](https://cdn.discordapp.com/attachments/540684092728016937/541374030796816384/JPEG_20190202_134656.jpg)
 ![](https://cdn.discordapp.com/attachments/540684092728016937/541398352714006538/JPEG_20190202_152330.jpg)
+
+Kristofer's Designs:
+![Design 1](https://cdn.discordapp.com/attachments/540684092728016937/540757947601387560/image0.jpg)
+![](https://cdn.discordapp.com/attachments/540684092728016937/540757982376493056/image0.jpg)
+![](https://cdn.discordapp.com/attachments/540684092728016937/540758018732589056/image0.jpg)
