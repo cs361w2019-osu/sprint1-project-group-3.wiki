@@ -44,4 +44,11 @@ Dakota Design 3: We liked the idea of tracking wins, losses, and total games in 
 ## Error View
 ![](https://cdn.discordapp.com/attachments/540684092728016937/542508156732047390/IMG_0693.JPG)
 
+# Usability Analysis
+
+## Learnability
+## Efficiency
+## Memorability
+## Errors
+## Satisfaction
 
