@@ -5,5 +5,5 @@ Our design is very minimal, which allows users who know the few rules of the gam
 # Memorability
 This UI is very memorable due to its extreme learnability. The UI is simple, with very few buttons and very few rules. This means that no matter how much a returning user has forgotten, the amount of knowledge required to operate the program optimally is very small.
 # Errors
-
+There are few errors a user can make because there are few inputs users are allowed to make. The users can attempt to place ships overhanging the grid, place ships overlapping each other, or fire on a square that has already been fired at. In all of these cases there is a pop-up window that notifies the user of their error, and then allows them to reattempt the action they were making. The UI handles errors in a simple, stable, and secure way that does not break or end the game.
 # Satisfaction
