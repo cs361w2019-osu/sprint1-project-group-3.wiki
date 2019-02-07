@@ -1,1 +1,11 @@
-Welcome to the sprint1-project-group-3 wiki!
+# Welcome to the sprint1-project-group-3 wiki!
+
+## Sprint 1
+* [user stories](https://github.com/cs361w2019-osu/sprint1-project-group-3/wiki/User-Stories)
+* [definitions of done](https://github.com/cs361w2019-osu/sprint1-project-group-3/wiki/Definitions-of-Done)
+
+## Sprint 2
+* [overview](https://github.com/cs361w2019-osu/sprint1-project-group-3/wiki/Sprint-2)
+* [usability analysis](https://github.com/cs361w2019-osu/sprint1-project-group-3/wiki/Sprint-2---Usability)
+
+
