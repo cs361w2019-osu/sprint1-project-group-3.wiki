@@ -1,1 +1,5 @@
-  asdfa
+# Learnability
+# Efficiency
+# Memorability
+# Errors
+# Satisfaction
