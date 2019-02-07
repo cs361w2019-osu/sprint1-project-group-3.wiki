@@ -46,9 +46,4 @@ Dakota Design 3: We liked the idea of tracking wins, losses, and total games in 
 
 # Usability Analysis
 
-## Learnability
-## Efficiency
-## Memorability
-## Errors
-## Satisfaction
-
+[here](https://github.com/cs361w2019-osu/sprint1-project-group-3/wiki/Sprint-2---Usability)
