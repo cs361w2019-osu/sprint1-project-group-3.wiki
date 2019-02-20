@@ -40,7 +40,7 @@ To summarize:
 -Reveals a 3 square radius of the game board, showing the location of ships. The pulse does not count as a hit on the ships and does not reveal the Captains' Quarters on the Battleship or the Destroyer.
 
 ### Confirmation:
-This feature has _ main areas that need testing:
+This feature has 3 main areas that need testing:
 
 -Does the user successfully get 2 charges of the sonar pulse after sinking the first ship?
 
