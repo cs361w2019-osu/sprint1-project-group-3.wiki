@@ -14,8 +14,14 @@ To summarize:
 
 -Only add to the Battleship and Destroyer, for it adds no real strategy to add to the Minesweeper which was the goal.
 
-### Confirmation: 
+### Confirmation:
+This function has three main areas that need testing:
 
+-Does the captains' quarters actually sinks the ship if hit twice?
+
+-Does the game board clearly display the captains' quarters after it has been hit the first time as being distinct from a normal hit?
+
+-Does the board display the entire ship once it has been sunk by hitting the captains' quarters twice?
 
 # User Story 2: Sonar Pulse
 
@@ -34,3 +40,10 @@ To summarize:
 -Reveals a 3 square radius of the game board, showing the location of ships. The pulse does not count as a hit on the ships and does not reveal the Captains' Quarters on the Battleship or the Destroyer.
 
 ### Confirmation:
+This feature has _ main areas that need testing:
+
+-Does the user successfully get 2 charges of the sonar pulse after sinking the first ship?
+
+-Does the sonar pulse reveal the correctly sized area on the game board?
+
+-Does the revealed area correctly display if there are ships present without disclosing the location of the captain's quarters?
