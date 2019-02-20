@@ -17,8 +17,16 @@ Confirmation:
 
 User Story 2: Sonar Pulse
 
-Card:
+Card: As a player, I would like to speed up finding ships, so that i don't spend most of my time playing your game missing.
 
-Conversation:
+Conversation: Speaking with the customer, they are unhappy with the length of time it takes to find subsequent ships. They complain that it takes too long to find ships, especially if they get unlucky in their guesses. They were expressing interest in some sort of sonar system that would scan the whole board and give them a ping in the location of the opponent ships. After explaining to them that that may end the game too quickly and discussing thematic alternatives we settled on a sonar pulse that the user can place on the board after sinking their first ship. This pulse will reveal squares on the board that are occupied by ships in a 3 square radius from where the user places the pulse. The customer was still dissatisfied with how little was revealed and so we decided that the user should have access to 2 of these pulses after sinking the first ship.
+
+To summarize:
+
+-Add the sonar pulse action to the game.
+
+-User gets 2 charges after sinking their opponents first ship.
+
+-Reveals a 3 square radius of the game board, showing the location of ships. The pulse does not count as a hit on the ships and does not reveal the Captains' Quarters on the Battleship or the Destroyer.
 
 Confirmation:
