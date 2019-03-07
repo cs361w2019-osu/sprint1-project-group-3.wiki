@@ -16,8 +16,7 @@ To summarize:
 ### Confirmation:
 
 - submarines can be placed under different ships
-- submarines, when submerged, cannot be hit by anything but the space laser
-
+- submarines, when submerged, cannot be hit by the cannon
 
 # User Story 2: Space Laser
 
