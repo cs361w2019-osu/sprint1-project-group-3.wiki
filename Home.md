@@ -14,3 +14,4 @@
 
 ## Sprint 4
 * [user stories](https://github.com/cs361w2019-osu/sprint1-project-group-3/wiki/Sprint-4-User-Stories)
+* [UML diagrams](https://github.com/cs361w2019-osu/sprint1-project-group-3/wiki/Sprint-4-UML-Diagrams)
